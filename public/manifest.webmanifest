@@ -1,0 +1,9 @@
+{
+  "name": "Hostel Wallet",
+  "short_name": "Hostel Wallet",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f6fa",
+  "theme_color": "#1e293b",
+  "description": "Track irregular allowances from Dad, daily hostel expenses, weekly spending, and sync with Supabase."
+}
